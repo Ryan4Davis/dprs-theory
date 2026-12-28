@@ -1,4 +1,4 @@
-```python
+cat > dprs_reproduce.py << 'EOF'
 #!/usr/bin/env python3
 """
 Reproduction script for DPRS.v6 residual weights, spectral surrogates,
@@ -57,4 +57,4 @@ for k, (lam, rho) in data.items():
     print(f"k={k}: λ_max(A)≈{lam}, ρ≈{rho}")
 
 print("\nAll results reproduced from closed discrete rules. No continuous parameters adjusted.")
-```
+EOF
