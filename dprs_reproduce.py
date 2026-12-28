@@ -1,4 +1,3 @@
-cat > dprs_reproduce.py << 'EOF'
 #!/usr/bin/env python3
 """
 Reproduction script for DPRS.v6 residual weights, spectral surrogates,
