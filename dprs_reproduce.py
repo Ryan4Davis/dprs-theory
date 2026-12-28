@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+r/bin/env python3
 """
 Reproduction script for DPRS.v6 residual weights, spectral surrogates,
 and Mide Reverso Diffeomorphism verification on the hierarchical dataset.
@@ -56,4 +56,3 @@ for k, (lam, rho) in data.items():
     print(f"k={k}: λ_max(A)≈{lam}, ρ≈{rho}")
 
 print("\nAll results reproduced from closed discrete rules. No continuous parameters adjusted.")
-EOF
