@@ -1,4 +1,4 @@
-r/bin/env python3
+#!/usr/bin/env python3
 """
 Reproduction script for DPRS.v6 residual weights, spectral surrogates,
 and Mide Reverso Diffeomorphism verification on the hierarchical dataset.
