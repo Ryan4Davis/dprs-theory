@@ -51,3 +51,13 @@ Public timestamp deposit. All discrete rules are closed. Continuum and Lorentzia
 
 License
 CC0 1.0 Universal – Public Domain Dedication
+
+## Companion work
+
+**Black-hole information-paradox reorganization**  
+A companion manuscript reframes the black-hole information paradox as a hierarchical reorganization process that uses the same discrete Paley–ice-rule residual, elemental-seed complex, and interstice-preserving quadratic (Mide) diffeomorphism verified in this repository. The locked residual at generation 125 is identified with the cosmological term in both constructions.
+
+Repository:  
+https://github.com/Ryan4Davis/black-hole-info-paradox-dprs
+
+The black-hole manuscript cites the residual and diffeomorphism verification performed here; all numerical claims remain those of the closed discrete rules supplied in this repository.
